@@ -1,0 +1,295 @@
+<!doctype html>
+<html lang="uk" data-locale="uk">
+  <head>
+    <meta charset="utf-8" >
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" >
+    <meta name="color-scheme" content="dark" >
+    <meta name="theme-color" content="#191c14" >
+
+    <title data-i18n="meta.title">Часті запитання — Fibe</title>
+    <meta name="description" content="Відповіді на найпоширеніші запитання про Fibe — що це, для кого, як почати, де шукати ресурси та як отримати технічну підтримку." data-i18n-attr="content=meta.description">
+    <meta name="author" content="Fibe" >
+    <meta name="robots" content="index, follow, max-image-preview:large" >
+    <meta name="keywords" content="Fibe, fibe.gg, FAQ, часті запитання, допомога, підтримка, як почати, ранній доступ, що таке fibe, технічна підтримка" data-i18n-attr="content=meta.keywords">
+
+    <link rel="canonical" href="https://faq.fibe.gg/uk/">
+    <!-- i18n: search engines should see distinct, fully-rendered URLs per language -->
+    <link rel="alternate" hreflang="en" href="https://faq.fibe.gg/" >
+    <link rel="alternate" hreflang="uk" href="https://faq.fibe.gg/uk/" >
+    <link rel="alternate" hreflang="x-default" href="https://faq.fibe.gg/" >
+    <link rel="icon" type="image/svg+xml" href="/fibe.svg" >
+    <link rel="alternate icon" href="/img/favicon.ico" sizes="any" >
+    <link rel="icon" type="image/png" href="/img/icon-192.png" sizes="192x192" >
+    <link rel="icon" type="image/png" href="/img/icon-512.png" sizes="512x512" >
+    <link rel="apple-touch-icon" href="/img/apple-touch-icon.png" >
+    <link rel="manifest" href="/site.webmanifest" >
+
+    <meta property="og:site_name" content="Fibe" data-i18n-attr="content=meta.og_site_name">
+    <meta property="og:type" content="website" >
+    <meta property="og:title" content="Часті запитання Fibe — відповіді на твої питання" data-i18n-attr="content=meta.og_title">
+    <meta property="og:description" content="Що таке Fibe? Для кого він? Як почати і де отримати допомогу? Короткі відповіді — усе в одному місці." data-i18n-attr="content=meta.og_description">
+    <meta property="og:url" content="https://faq.fibe.gg/" >
+    <meta property="og:image" content="https://faq.fibe.gg/img/og-default.png" >
+    <meta name="twitter:card" content="summary_large_image" >
+    <meta name="twitter:title" content="Часті запитання Fibe — відповіді на твої питання" data-i18n-attr="content=meta.twitter_title">
+    <meta name="twitter:description" content="Що таке Fibe? Для кого він? Як почати і де отримати допомогу? Короткі відповіді — усе в одному місці." data-i18n-attr="content=meta.twitter_description">
+    <meta name="twitter:image" content="https://faq.fibe.gg/img/og-default.png" >
+
+    <!-- FAQPage structured data — generated per-locale at build time. -->
+    <script type="application/ld+json" data-faq-jsonld>{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Що таке Fibe (просто) ?","acceptedAnswer":{"@type":"Answer","text":"Це новий спосіб створювати програми — для кожного, що масштабується з досвідом:1. Опиши свою ідею в чаті2. Зачекай, поки агент її збудує3. Перейди за URL, щоб переглянути результат4. Повтори"}},{"@type":"Question","name":"Що таке Fibe (технічно) ?","acceptedAnswer":{"@type":"Answer","text":"Це оркестратор docker compose, де git і LLM-агенти — повноправні учасники:1. Опиши свій застосунок як файл docker-compose.yml2. Додай кілька docker-міток до docker-compose.yml (самостійно або за допомогою нашого llms.txt)3. Розгорни Playground (проєкт docker compose) на власній або керованій Fibe VM через Fibe CLI чи UI4. Почни створювати Playground-и для кожного в команді або під кожну фічу5. Підключай власну LLM"}},{"@type":"Question","name":"Для кого Fibe?","acceptedAnswer":{"@type":"Answer","text":"Для будь-кого. Детальніше — на why.fibe.gg"}},{"@type":"Question","name":"Як почати?","acceptedAnswer":{"@type":"Answer","text":"Зараз Fibe у закритому беті.Підпишись на when.fibe.gg, щоб дізнатися, щойно відкриється твоя хвиля.Попроси ранній доступ, написавши на beta@fibe.gg."}},{"@type":"Question","name":"Як отримати технічну підтримку?","acceptedAnswer":{"@type":"Answer","text":"Fibe — складний продукт. Є кілька варіантів:Підтримка спільнотиПереглянь нашу документаціюСтвори issue чи обговорення на GithubЗапитай нас на support@fibe.ggДолучайся до нашого SlackКорпоративна підтримкаНапиши на enterprise@fibe.gg"}},{"@type":"Question","name":"Які ще ресурси про Fibe існують?","acceptedAnswer":{"@type":"Answer","text":"why.fibe.ggwhats.fibe.ggwhere.fibe.ggwhen.fibe.ggblog.fibe.ggfaq.fibe.gggithub.com/fibegg"}}]}</script>
+
+    <!-- Type: Chakra Petch (display, Latin) · Play (display fallback with
+         Cyrillic for /uk/) · IBM Plex Sans (body) · JetBrains Mono (labels) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" >
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin >
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=Play:wght@400;700&family=IBM+Plex+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500;700&display=swap" >
+
+    <link rel="preload" href="/assets/style.css?v=1" as="style" >
+    <link rel="stylesheet" href="/assets/style.css?v=1" >
+  </head>
+
+  <body>
+    <a class="skip-link" href="#main" data-i18n="a11y.skip">Перейти до вмісту</a>
+
+    <header class="nav" aria-label="Primary">
+      <div class="nav__inner">
+        <button class="nav__toggle" type="button" aria-label="Відкрити меню" aria-expanded="false" aria-controls="nav-drawer" data-drawer-toggle data-i18n-attr="aria-label=a11y.open_menu">
+          <span class="nav__toggle-bar" aria-hidden="true"></span>
+          <span class="nav__toggle-bar" aria-hidden="true"></span>
+          <span class="nav__toggle-bar" aria-hidden="true"></span>
+        </button>
+
+        <a class="nav__brand" href="/" aria-label="Fibe">
+          <img class="nav__mark" src="/fibe.svg" alt="" width="28" height="28" aria-hidden="true" >
+          <span class="nav__word">Fibe</span>
+          <span class="nav__slash" aria-hidden="true">/</span>
+          <span class="nav__sub">faq</span>
+        </a>
+
+        <nav class="nav__family" aria-label="The Fibe family of sites">
+          <a class="nav__family-link" href="https://why.fibe.gg/" rel="noopener" data-i18n="nav.family.why">why</a>
+          <a class="nav__family-link" href="https://whats.fibe.gg/" rel="noopener" data-i18n="nav.family.whats">whats</a>
+          <a class="nav__family-link" href="https://where.fibe.gg/" rel="noopener" data-i18n="nav.family.where">where</a>
+          <a class="nav__family-link" href="https://when.fibe.gg/" rel="noopener" data-i18n="nav.family.when">when</a>
+        </nav>
+
+        <a class="nav__lang" hreflang="en" href="/" data-i18n="nav.lang_switch_label" data-i18n-attr="hreflang=nav.lang_switch_hreflang;href=nav.lang_switch_href" aria-label="Switch language">English</a>
+
+        <a class="nav__cta" href="https://fibe.gg/" rel="noopener" data-i18n="nav.try_fibe">fibe →</a>
+      </div>
+    </header>
+
+    <!-- Mobile drawer (hidden on desktop). Lives outside <header> so it isn't
+         trapped by the nav's backdrop-filter containing block. -->
+    <div class="drawer" id="nav-drawer" hidden data-drawer>
+      <div class="drawer__backdrop" data-drawer-close></div>
+      <aside class="drawer__panel" role="dialog" aria-modal="true" aria-label="Site menu">
+        <div class="drawer__head">
+          <a class="nav__brand" href="/" aria-label="Fibe">
+            <img class="nav__mark" src="/fibe.svg" alt="" width="28" height="28" aria-hidden="true" >
+            <span class="nav__word">Fibe</span>
+            <span class="nav__slash" aria-hidden="true">/</span>
+            <span class="nav__sub">faq</span>
+          </a>
+          <button class="drawer__close" type="button" aria-label="Закрити меню" data-drawer-close data-i18n-attr="aria-label=a11y.close_menu">×</button>
+        </div>
+        <nav class="drawer__nav" aria-label="The Fibe family of sites">
+          <a class="drawer__link" href="https://why.fibe.gg/" rel="noopener" data-i18n="nav.family.why">why</a>
+          <a class="drawer__link" href="https://whats.fibe.gg/" rel="noopener" data-i18n="nav.family.whats">whats</a>
+          <a class="drawer__link" href="https://where.fibe.gg/" rel="noopener" data-i18n="nav.family.where">where</a>
+          <a class="drawer__link" href="https://when.fibe.gg/" rel="noopener" data-i18n="nav.family.when">when</a>
+        </nav>
+        <a class="drawer__lang" hreflang="en" href="/" data-i18n="nav.lang_switch_label" data-i18n-attr="hreflang=nav.lang_switch_hreflang;href=nav.lang_switch_href">English</a>
+        <a class="nav__cta drawer__cta" href="https://fibe.gg/" rel="noopener" data-i18n="nav.try_fibe">fibe →</a>
+      </aside>
+    </div>
+
+    <main id="main">
+      <!-- ── Hero ───────────────────────────────────────────────── -->
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero__glow" aria-hidden="true"></div>
+        <div class="hero__inner">
+          <h1 id="hero-title" class="hero__title" data-i18n="hero.title">Питання? Є відповіді.</h1>
+        </div>
+      </section>
+
+      <!-- ── FAQ accordion ──────────────────────────────────────── -->
+      <section class="faq" aria-labelledby="faq-heading">
+        <h2 id="faq-heading" class="visually-hidden" data-i18n="faq.heading">Часті запитання</h2>
+        <div class="faq__list" data-faq-list>
+        <article class="qterm" data-qterm>
+          <div class="qterm__bar" aria-hidden="true">
+            <span class="qterm__dots"><i></i><i></i><i></i></span>
+            <span class="qterm__name">fibe@faq</span>
+          </div>
+          <div class="qterm__body">
+            <h3 class="qterm__cmd"><span class="qterm__prompt" aria-hidden="true">$</span> <span class="qterm__q">Що таке Fibe (просто) ?</span><span class="qterm__caret qterm__caret--q" aria-hidden="true"></span></h3>
+            <div class="qterm__out">
+              <span class="qterm__prompt qterm__prompt--out" aria-hidden="true">&gt;</span>
+              <span class="qterm__typed" aria-hidden="true"></span>
+              <span class="qterm__confirm"><span class="qterm__ask-label">показати відповідь?</span> <span class="qterm__keys"><span class="qterm__bracket" aria-hidden="true">[</span><button class="qterm__key qterm__key--y" type="button" data-ask tabindex="-1" aria-label="показати відповідь?">Так</button><span class="qterm__key-sep" aria-hidden="true">/</span><button class="qterm__key qterm__key--n" type="button" data-dismiss aria-hidden="true" tabindex="-1">ні</button><span class="qterm__bracket" aria-hidden="true">]</span></span><span class="qterm__enter" aria-hidden="true">&#8629;</span></span><span class="qterm__caret qterm__caret--a" aria-hidden="true"></span>
+              <div class="qterm__a"><p>Це новий спосіб створювати програми — для кожного, що масштабується з досвідом:</p><p>1. Опиши свою ідею в чаті</p><p>2. Зачекай, поки агент її збудує</p><p>3. Перейди за URL, щоб переглянути результат</p><p>4. Повтори</p></div>
+            </div>
+          </div>
+        </article>
+
+        <article class="qterm" data-qterm>
+          <div class="qterm__bar" aria-hidden="true">
+            <span class="qterm__dots"><i></i><i></i><i></i></span>
+            <span class="qterm__name">fibe@faq</span>
+          </div>
+          <div class="qterm__body">
+            <h3 class="qterm__cmd"><span class="qterm__prompt" aria-hidden="true">$</span> <span class="qterm__q">Що таке Fibe (технічно) ?</span><span class="qterm__caret qterm__caret--q" aria-hidden="true"></span></h3>
+            <div class="qterm__out">
+              <span class="qterm__prompt qterm__prompt--out" aria-hidden="true">&gt;</span>
+              <span class="qterm__typed" aria-hidden="true"></span>
+              <span class="qterm__confirm"><span class="qterm__ask-label">показати відповідь?</span> <span class="qterm__keys"><span class="qterm__bracket" aria-hidden="true">[</span><button class="qterm__key qterm__key--y" type="button" data-ask tabindex="-1" aria-label="показати відповідь?">Так</button><span class="qterm__key-sep" aria-hidden="true">/</span><button class="qterm__key qterm__key--n" type="button" data-dismiss aria-hidden="true" tabindex="-1">ні</button><span class="qterm__bracket" aria-hidden="true">]</span></span><span class="qterm__enter" aria-hidden="true">&#8629;</span></span><span class="qterm__caret qterm__caret--a" aria-hidden="true"></span>
+              <div class="qterm__a"><p>Це оркестратор docker compose, де git і LLM-агенти — повноправні учасники:</p><p>1. Опиши свій застосунок як файл <code>docker-compose.yml</code></p><p>2. Додай кілька docker-міток до <code>docker-compose.yml</code> (самостійно або за допомогою нашого <a href="https://whats.fibe.gg/llms.txt" rel="noopener">llms.txt</a>)</p><p>3. Розгорни Playground (проєкт docker compose) на власній або керованій Fibe VM через Fibe CLI чи UI</p><p>4. Почни створювати Playground-и для кожного в команді або під кожну фічу</p><p>5. Підключай власну LLM</p></div>
+            </div>
+          </div>
+        </article>
+
+        <article class="qterm" data-qterm>
+          <div class="qterm__bar" aria-hidden="true">
+            <span class="qterm__dots"><i></i><i></i><i></i></span>
+            <span class="qterm__name">fibe@faq</span>
+          </div>
+          <div class="qterm__body">
+            <h3 class="qterm__cmd"><span class="qterm__prompt" aria-hidden="true">$</span> <span class="qterm__q">Для кого Fibe?</span><span class="qterm__caret qterm__caret--q" aria-hidden="true"></span></h3>
+            <div class="qterm__out">
+              <span class="qterm__prompt qterm__prompt--out" aria-hidden="true">&gt;</span>
+              <span class="qterm__typed" aria-hidden="true"></span>
+              <span class="qterm__confirm"><span class="qterm__ask-label">показати відповідь?</span> <span class="qterm__keys"><span class="qterm__bracket" aria-hidden="true">[</span><button class="qterm__key qterm__key--y" type="button" data-ask tabindex="-1" aria-label="показати відповідь?">Так</button><span class="qterm__key-sep" aria-hidden="true">/</span><button class="qterm__key qterm__key--n" type="button" data-dismiss aria-hidden="true" tabindex="-1">ні</button><span class="qterm__bracket" aria-hidden="true">]</span></span><span class="qterm__enter" aria-hidden="true">&#8629;</span></span><span class="qterm__caret qterm__caret--a" aria-hidden="true"></span>
+              <div class="qterm__a"><p>Для будь-кого. Детальніше — на <a href="https://why.fibe.gg/" rel="noopener">why.fibe.gg</a></p></div>
+            </div>
+          </div>
+        </article>
+
+        <article class="qterm" data-qterm>
+          <div class="qterm__bar" aria-hidden="true">
+            <span class="qterm__dots"><i></i><i></i><i></i></span>
+            <span class="qterm__name">fibe@faq</span>
+          </div>
+          <div class="qterm__body">
+            <h3 class="qterm__cmd"><span class="qterm__prompt" aria-hidden="true">$</span> <span class="qterm__q">Як почати?</span><span class="qterm__caret qterm__caret--q" aria-hidden="true"></span></h3>
+            <div class="qterm__out">
+              <span class="qterm__prompt qterm__prompt--out" aria-hidden="true">&gt;</span>
+              <span class="qterm__typed" aria-hidden="true"></span>
+              <span class="qterm__confirm"><span class="qterm__ask-label">показати відповідь?</span> <span class="qterm__keys"><span class="qterm__bracket" aria-hidden="true">[</span><button class="qterm__key qterm__key--y" type="button" data-ask tabindex="-1" aria-label="показати відповідь?">Так</button><span class="qterm__key-sep" aria-hidden="true">/</span><button class="qterm__key qterm__key--n" type="button" data-dismiss aria-hidden="true" tabindex="-1">ні</button><span class="qterm__bracket" aria-hidden="true">]</span></span><span class="qterm__enter" aria-hidden="true">&#8629;</span></span><span class="qterm__caret qterm__caret--a" aria-hidden="true"></span>
+              <div class="qterm__a"><p>Зараз Fibe у закритому беті.</p><ul><li><strong>Підпишись</strong> на <a href="https://when.fibe.gg/" rel="noopener">when.fibe.gg</a>, щоб дізнатися, щойно відкриється твоя хвиля.</li><li><strong>Попроси ранній доступ</strong>, написавши на <a href="mailto:beta@fibe.gg?subject=Beta%20access%20request" rel="noopener">beta@fibe.gg</a>.</li></ul></div>
+            </div>
+          </div>
+        </article>
+
+        <article class="qterm" data-qterm>
+          <div class="qterm__bar" aria-hidden="true">
+            <span class="qterm__dots"><i></i><i></i><i></i></span>
+            <span class="qterm__name">fibe@faq</span>
+          </div>
+          <div class="qterm__body">
+            <h3 class="qterm__cmd"><span class="qterm__prompt" aria-hidden="true">$</span> <span class="qterm__q">Як отримати технічну підтримку?</span><span class="qterm__caret qterm__caret--q" aria-hidden="true"></span></h3>
+            <div class="qterm__out">
+              <span class="qterm__prompt qterm__prompt--out" aria-hidden="true">&gt;</span>
+              <span class="qterm__typed" aria-hidden="true"></span>
+              <span class="qterm__confirm"><span class="qterm__ask-label">показати відповідь?</span> <span class="qterm__keys"><span class="qterm__bracket" aria-hidden="true">[</span><button class="qterm__key qterm__key--y" type="button" data-ask tabindex="-1" aria-label="показати відповідь?">Так</button><span class="qterm__key-sep" aria-hidden="true">/</span><button class="qterm__key qterm__key--n" type="button" data-dismiss aria-hidden="true" tabindex="-1">ні</button><span class="qterm__bracket" aria-hidden="true">]</span></span><span class="qterm__enter" aria-hidden="true">&#8629;</span></span><span class="qterm__caret qterm__caret--a" aria-hidden="true"></span>
+              <div class="qterm__a"><p>Fibe — складний продукт. Є кілька варіантів:</p><h4>Підтримка спільноти</h4><ul><li>Переглянь нашу <a href="https://whats.fibe.gg/" rel="noopener">документацію</a></li><li>Створи issue чи обговорення на <a href="https://github.com/fibegg" rel="noopener">Github</a></li><li>Запитай нас на <a href="mailto:support@fibe.gg?subject=Fibe%20support" rel="noopener">support@fibe.gg</a></li><li>Долучайся до нашого <a href="https://fibegg.slack.com" rel="noopener">Slack</a></li></ul><h4>Корпоративна підтримка</h4><ul><li>Напиши на <a href="mailto:support@fibe.gg?subject=Fibe%20support" rel="noopener">enterprise@fibe.gg</a></li></ul></div>
+            </div>
+          </div>
+        </article>
+
+        <article class="qterm" data-qterm>
+          <div class="qterm__bar" aria-hidden="true">
+            <span class="qterm__dots"><i></i><i></i><i></i></span>
+            <span class="qterm__name">fibe@faq</span>
+          </div>
+          <div class="qterm__body">
+            <h3 class="qterm__cmd"><span class="qterm__prompt" aria-hidden="true">$</span> <span class="qterm__q">Які ще ресурси про Fibe існують?</span><span class="qterm__caret qterm__caret--q" aria-hidden="true"></span></h3>
+            <div class="qterm__out">
+              <span class="qterm__prompt qterm__prompt--out" aria-hidden="true">&gt;</span>
+              <span class="qterm__typed" aria-hidden="true"></span>
+              <span class="qterm__confirm"><span class="qterm__ask-label">показати відповідь?</span> <span class="qterm__keys"><span class="qterm__bracket" aria-hidden="true">[</span><button class="qterm__key qterm__key--y" type="button" data-ask tabindex="-1" aria-label="показати відповідь?">Так</button><span class="qterm__key-sep" aria-hidden="true">/</span><button class="qterm__key qterm__key--n" type="button" data-dismiss aria-hidden="true" tabindex="-1">ні</button><span class="qterm__bracket" aria-hidden="true">]</span></span><span class="qterm__enter" aria-hidden="true">&#8629;</span></span><span class="qterm__caret qterm__caret--a" aria-hidden="true"></span>
+              <div class="qterm__a"><ul><li><a href="https://why.fibe.gg/" rel="noopener">why.fibe.gg</a></li><li><a href="https://whats.fibe.gg/" rel="noopener">whats.fibe.gg</a></li><li><a href="https://where.fibe.gg/" rel="noopener">where.fibe.gg</a></li><li><a href="https://when.fibe.gg/" rel="noopener">when.fibe.gg</a></li><li><a href="https://blog.fibe.gg/" rel="noopener">blog.fibe.gg</a></li><li><a href="https://faq.fibe.gg/" rel="noopener">faq.fibe.gg</a></li><li><a href="https://github.com/fibegg" rel="noopener">github.com/fibegg</a></li></ul></div>
+            </div>
+          </div>
+        </article></div>
+      </section>
+
+      <!-- ── Still got questions? ───────────────────────────────── -->
+      <section class="contact" aria-labelledby="contact-title">
+        <div class="contact__card">
+          <div class="contact__glow" aria-hidden="true"></div>
+          <h2 id="contact-title" class="contact__title" data-i18n="contact.title">Залишилося запитання?</h2>
+          <p class="contact__lede" data-i18n="contact.lede">Не знайшов відповіді тут?</p>
+          <div class="contact__actions">
+            <a class="btn btn--primary" href="mailto:beta@fibe.gg?subject=Question%20about%20Fibe" rel="noopener">
+              <span data-i18n="contact.email_label">Написати на support@fibe.gg</span>
+            </a>
+            <a class="btn btn--ghost" href="https://github.com/fibegg" target="_blank" rel="noopener noreferrer">
+              <span data-i18n="contact.github_label">Створити issue на GitHub</span>
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer" role="contentinfo">
+      <div class="footer__inner">
+        <nav class="footer__family" aria-label="The Fibe family of sites">
+          <a class="footer__family-link" href="https://fibe.gg/" rel="noopener" data-i18n="footer.family.fibe_gg">fibe.gg</a>
+          <span class="footer__family-sep" aria-hidden="true">·</span>
+          <a class="footer__family-link" href="https://why.fibe.gg/" rel="noopener" data-i18n="footer.family.why">why</a>
+          <span class="footer__family-sep" aria-hidden="true">·</span>
+          <a class="footer__family-link" href="https://where.fibe.gg/" rel="noopener" data-i18n="footer.family.where">where</a>
+          <span class="footer__family-sep" aria-hidden="true">·</span>
+          <a class="footer__family-link" href="https://when.fibe.gg/" rel="noopener" data-i18n="footer.family.when">when</a>
+          <span class="footer__family-sep" aria-hidden="true">·</span>
+          <a class="footer__family-link" href="https://whats.fibe.gg/" rel="noopener" data-i18n="footer.family.whats">whats</a>
+          <span class="footer__family-sep" aria-hidden="true">·</span>
+          <a class="footer__family-link" href="https://faq.fibe.gg/" aria-current="page" data-i18n="footer.family.faq">faq</a>
+          <span class="footer__family-sep" aria-hidden="true">·</span>
+          <a class="footer__family-link" href="https://blog.fibe.gg/" rel="noopener" data-i18n="footer.family.blog">blog</a>
+        </nav>
+        <nav class="footer__social" aria-label="Fibe on social platforms">
+          <a class="footer__icon" href="https://github.com/fibegg" rel="me noopener noreferrer" target="_blank" aria-label="Fibe on GitHub" title="GitHub">
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true">
+              <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12Z"></path>
+            </svg>
+          </a>
+          <a class="footer__icon" href="https://blog.fibe.gg/" rel="noopener noreferrer" target="_blank" aria-label="Fibe blog" title="Blog">
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true">
+              <path d="M4 3h16a1 1 0 0 1 1 1v16a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1Zm3 4v2h10V7H7Zm0 4v2h10v-2H7Zm0 4v2h7v-2H7Z"></path>
+            </svg>
+          </a>
+          <a class="footer__icon" href="https://buttondown.com/fibe.gg" target="_blank" rel="noopener noreferrer" aria-label="Fibe newsletter on Buttondown" title="Newsletter (Buttondown)">
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true">
+              <path d="M20 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2zm0 4.236-8 4.764-8-4.764V6h16zm0 9.764H4V10.6l8 4.764 8-4.764z"></path>
+            </svg>
+          </a>
+        </nav>
+        <div class="footer__support" role="note">
+          <span class="flag" aria-hidden="true">🇺🇦</span>
+          <span class="footer__support-text" data-i18n="footer.support"><strong>Підтримай Україну.</strong>
+            <span class="footer__support-sub">росія — країна-терорист.</span></span>
+        </div>
+        <div class="footer__copy" data-i18n="footer.copyright">© <span id="year">2026</span> fibe.gg — Усі права захищено.</div>
+      </div>
+    </footer>
+
+    <script src="/assets/script.js?v=1" defer></script>
+    <!-- Dev hot-reload: connects only when the page is served from a localhost
+         port (i.e. `npm run dev`). On any other host this script is a no-op,
+         so it costs ~300 bytes in production and never runs. -->
+    <script>
+      (() => {
+        const host = location.hostname;
+        if (host !== "localhost" && host !== "127.0.0.1") return;
+        if (!location.port) return;
+        const port = parseInt(location.port, 10) + 1;
+        try {
+          const es = new EventSource(`http://${host}:${port}/__reload`);
+          es.addEventListener("reload", () => location.reload());
+        } catch {}
+      })();
+    </script>
+  </body>
+</html>

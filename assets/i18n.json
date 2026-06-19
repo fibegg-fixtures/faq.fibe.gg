@@ -1,0 +1,224 @@
+{
+  "en": {
+    "meta": {
+      "title": "FAQ — Fibe",
+      "description": "Answers to the most common questions about Fibe — what it is, who it's for, how to get started, where to find resources, and how to get technical support.",
+      "keywords": "Fibe, fibe.gg, FAQ, frequently asked questions, help, support, getting started, early access, what is fibe, technical support",
+      "og_site_name": "Fibe",
+      "og_title": "Fibe FAQ — your questions, answered",
+      "og_description": "What is Fibe? Who is it for? How do I start, and where do I get help? The short answers, all in one place.",
+      "twitter_title": "Fibe FAQ — your questions, answered",
+      "twitter_description": "What is Fibe? Who is it for? How do I start, and where do I get help? The short answers, all in one place."
+    },
+    "a11y": {
+      "skip": "Skip to content",
+      "open_menu": "Open menu",
+      "close_menu": "Close menu"
+    },
+    "nav": {
+      "family": {
+        "why": "why",
+        "whats": "whats",
+        "where": "where",
+        "when": "when"
+      },
+      "try_fibe": "fibe →",
+      "lang_switch_label": "Українська",
+      "lang_switch_href": "/uk/",
+      "lang_switch_hreflang": "uk"
+    },
+    "hero": {
+      "eyebrow": "Help center",
+      "title": "Questions? Answered.",
+      "lede": "The short version of everything people ask us most — what Fibe is, who it's for, how to start, and where to get help. Tap a question to open it.",
+      "terminal": [
+        {
+          "q": "what is fibe?",
+          "a": "the missing workshop for building software."
+        },
+        {
+          "q": "do i need to code?",
+          "a": "no — fibe meets you where you are."
+        },
+        {
+          "q": "how do i start?",
+          "a": "summon a genie. describe your idea. ship."
+        },
+        {
+          "q": "is my code private?",
+          "a": "yes. your code and data stay yours."
+        }
+      ]
+    },
+    "faq": {
+      "heading": "Frequently asked questions",
+      "items": [
+        {
+          "q": "What is Fibe?",
+          "a": "<p>Fibe is the missing workshop for building software — a new, faster way to go from an idea to something that actually ships. It meets you where you are: whether you've never written a line of code, or you ship startups in your sleep, Fibe gives you the environment, the tools, and the AI to do the work.</p><p>The shortest answer: it's the straight path through the genome of software. For the longer answer, see <a href=\"https://why.fibe.gg/\" rel=\"noopener\">why.fibe.gg</a>.</p>"
+        },
+        {
+          "q": "Who is Fibe for?",
+          "a": "<p>Everyone who builds — at every level. Complete beginners with an idea and no code, hobbyists sharpening their craft, founders chasing a dream, CTOs answering to shareholders, and researchers pushing the edge. Fibe meets each of them where they are.</p><p>Not sure which path is yours? <a href=\"https://why.fibe.gg/\" rel=\"noopener\">why.fibe.gg</a> walks through every kind of builder.</p>"
+        },
+        {
+          "q": "How do I get started?",
+          "a": "<p>Fibe is currently in closed beta, opening up in waves. Two ways in:</p><ul><li><strong>Subscribe</strong> at <a href=\"https://when.fibe.gg/\" rel=\"noopener\">when.fibe.gg</a> to get notified the moment your wave opens.</li><li><strong>Request early access</strong> by emailing <a href=\"mailto:beta@fibe.gg?subject=Beta%20access%20request\">beta@fibe.gg</a> — tell us what you want to build. We read every one.</li></ul><p>Already approved? Head straight to <a href=\"https://fibe.gg/\" rel=\"noopener\">fibe.gg</a>.</p>"
+        },
+        {
+          "q": "What can I build with Fibe?",
+          "a": "<p>Real software — web apps, backends, automations, prototypes, and the tooling around them. Fibe gives you ready-to-go development environments and AI that works alongside you, so you spend your time on the idea instead of the setup.</p><p>For a tour of what Fibe actually does, see <a href=\"https://whats.fibe.gg/\" rel=\"noopener\">whats.fibe.gg</a>.</p>"
+        },
+        {
+          "q": "Is Fibe free?",
+          "a": "<p>During the closed beta, early-access builders can try Fibe at no cost while we refine it. Final pricing will be announced before general availability, and we'll always keep a path open for people who are just getting started.</p><p>Subscribe at <a href=\"https://when.fibe.gg/\" rel=\"noopener\">when.fibe.gg</a> to hear about pricing the moment it's set.</p>"
+        },
+        {
+          "q": "How do I get technical support?",
+          "a": "<p>A few ways, depending on what you need:</p><ul><li><strong>Email us</strong> at <a href=\"mailto:beta@fibe.gg?subject=Fibe%20support\">beta@fibe.gg</a> — the fastest route for account or access questions.</li><li><strong>Open an issue</strong> on <a href=\"https://github.com/fibegg\" target=\"_blank\" rel=\"noopener noreferrer\">github.com/fibegg</a> for bugs and technical problems.</li><li><strong>Browse the docs</strong> at <a href=\"https://whats.fibe.gg/\" rel=\"noopener\">whats.fibe.gg</a> for how-tos and capabilities.</li></ul>"
+        },
+        {
+          "q": "What other resources about Fibe exist?",
+          "a": "<p>Fibe lives across a small family of sites, each answering one question:</p><ul><li><a href=\"https://why.fibe.gg/\" rel=\"noopener\">why.fibe.gg</a> — why builders use Fibe</li><li><a href=\"https://whats.fibe.gg/\" rel=\"noopener\">whats.fibe.gg</a> — what Fibe does, with docs</li><li><a href=\"https://where.fibe.gg/\" rel=\"noopener\">where.fibe.gg</a> — where to find Fibe</li><li><a href=\"https://when.fibe.gg/\" rel=\"noopener\">when.fibe.gg</a> — when you can get in</li><li><a href=\"https://blog.fibe.gg/\" rel=\"noopener\">blog.fibe.gg</a> — updates and deep dives</li><li><a href=\"https://github.com/fibegg\" target=\"_blank\" rel=\"noopener noreferrer\">github.com/fibegg</a> — code and issues</li></ul>"
+        },
+        {
+          "q": "Is my code and data private?",
+          "a": "<p>Yes. Your projects, code, and data are yours. Fibe isolates each builder's work in its own environment, and we don't share your private projects. If you have a specific question about security or data handling, email <a href=\"mailto:beta@fibe.gg?subject=Privacy%20question\">beta@fibe.gg</a> and we'll answer directly.</p>"
+        }
+      ],
+      "ask_prompt": "show answer?",
+      "ask_yes": "Yes",
+      "ask_no": "no"
+    },
+    "contact": {
+      "title": "Still have a question?",
+      "lede": "Didn't find your answer here?",
+      "email_label": "Email support@fibe.gg",
+      "github_label": "Open an issue on GitHub"
+    },
+    "footer": {
+      "family": {
+        "fibe_gg": "fibe.gg",
+        "why": "why",
+        "where": "where",
+        "when": "when",
+        "whats": "whats",
+        "faq": "faq",
+        "blog": "blog"
+      },
+      "support": "<strong>Support Ukraine.</strong>\n            <span class=\"footer__support-sub\">russia is a terrorist state.</span>",
+      "copyright": "© <span id=\"year\">2026</span> fibe.gg — All rights reserved."
+    }
+  },
+  "uk": {
+    "meta": {
+      "title": "Часті запитання — Fibe",
+      "description": "Відповіді на найпоширеніші запитання про Fibe — що це, для кого, як почати, де шукати ресурси та як отримати технічну підтримку.",
+      "keywords": "Fibe, fibe.gg, FAQ, часті запитання, допомога, підтримка, як почати, ранній доступ, що таке fibe, технічна підтримка",
+      "og_site_name": "Fibe",
+      "og_title": "Часті запитання Fibe — відповіді на твої питання",
+      "og_description": "Що таке Fibe? Для кого він? Як почати і де отримати допомогу? Короткі відповіді — усе в одному місці.",
+      "twitter_title": "Часті запитання Fibe — відповіді на твої питання",
+      "twitter_description": "Що таке Fibe? Для кого він? Як почати і де отримати допомогу? Короткі відповіді — усе в одному місці."
+    },
+    "a11y": {
+      "skip": "Перейти до вмісту",
+      "open_menu": "Відкрити меню",
+      "close_menu": "Закрити меню"
+    },
+    "nav": {
+      "family": {
+        "why": "why",
+        "whats": "whats",
+        "where": "where",
+        "when": "when"
+      },
+      "try_fibe": "fibe →",
+      "lang_switch_label": "English",
+      "lang_switch_href": "/",
+      "lang_switch_hreflang": "en"
+    },
+    "hero": {
+      "eyebrow": "Центр допомоги",
+      "title": "Питання? Є відповіді.",
+      "lede": "Коротко про те, що в нас запитують найчастіше — що таке Fibe, для кого він, як почати і де отримати допомогу. Натисни на запитання, щоб відкрити його.",
+      "terminal": [
+        {
+          "q": "що таке fibe?",
+          "a": "майстерня, якої бракувало, щоб творити софт."
+        },
+        {
+          "q": "чи треба вміти кодувати?",
+          "a": "ні — fibe зустріне тебе там, де ти є."
+        },
+        {
+          "q": "як почати?",
+          "a": "виклич джина. опиши ідею. запускай."
+        },
+        {
+          "q": "мій код приватний?",
+          "a": "так. твій код і дані лишаються твоїми."
+        }
+      ]
+    },
+    "faq": {
+      "heading": "Часті запитання",
+      "items": [
+        {
+          "q": "Що таке Fibe?",
+          "a": "<p>Fibe — це майстерня для створення програм, якої тобі бракувало: новий, швидший шлях від ідеї до того, що справді працює й виходить у світ. Він зустрічає тебе там, де ти є: чи ти ніколи не писав жодного рядка коду, чи запускаєш стартапи уві сні — Fibe дає середовище, інструменти та AI, щоб робити справу.</p><p>Найкоротша відповідь: це прямий шлях крізь геном програмного забезпечення. Докладніше — на <a href=\"https://why.fibe.gg/\" rel=\"noopener\">why.fibe.gg</a>.</p>"
+        },
+        {
+          "q": "Для кого Fibe?",
+          "a": "<p>Для всіх, хто творить — на будь-якому рівні. Для початківців з ідеєю та без коду, для аматорів, що відточують ремесло, для засновників, що йдуть за мрією, для CTO, що звітують акціонерам, і для дослідників на передовій. Fibe зустрічає кожного там, де він є.</p><p>Не впевнений, який шлях твій? <a href=\"https://why.fibe.gg/\" rel=\"noopener\">why.fibe.gg</a> проведе тебе через усі типи творців.</p>"
+        },
+        {
+          "q": "Як почати?",
+          "a": "<p>Зараз Fibe у закритому беті й відкривається хвилями. Є два шляхи:</p><ul><li><strong>Підпишись</strong> на <a href=\"https://when.fibe.gg/\" rel=\"noopener\">when.fibe.gg</a>, щоб дізнатися, щойно відкриється твоя хвиля.</li><li><strong>Попроси ранній доступ</strong>, написавши на <a href=\"mailto:beta@fibe.gg?subject=Beta%20access%20request\">beta@fibe.gg</a> — розкажи, що хочеш створити. Ми читаємо кожен лист.</li></ul><p>Вже схвалено? Переходь одразу на <a href=\"https://fibe.gg/\" rel=\"noopener\">fibe.gg</a>.</p>"
+        },
+        {
+          "q": "Що можна створити за допомогою Fibe?",
+          "a": "<p>Справжні програми — вебзастосунки, бекенди, автоматизації, прототипи та інструменти навколо них. Fibe дає готові середовища розробки та AI, що працює поруч із тобою, тож твій час іде на ідею, а не на налаштування.</p><p>Огляд того, що саме вміє Fibe — на <a href=\"https://whats.fibe.gg/\" rel=\"noopener\">whats.fibe.gg</a>.</p>"
+        },
+        {
+          "q": "Fibe безкоштовний?",
+          "a": "<p>Під час закритого бети творці з раннім доступом можуть користуватися Fibe безкоштовно, поки ми його вдосконалюємо. Остаточні ціни ми оголосимо перед загальним запуском, і завжди залишимо шлях для тих, хто тільки починає.</p><p>Підпишись на <a href=\"https://when.fibe.gg/\" rel=\"noopener\">when.fibe.gg</a>, щоб дізнатися про ціни одразу, щойно їх визначимо.</p>"
+        },
+        {
+          "q": "Як отримати технічну підтримку?",
+          "a": "<p>Кілька шляхів — залежно від того, що тобі потрібно:</p><ul><li><strong>Напиши нам</strong> на <a href=\"mailto:beta@fibe.gg?subject=Fibe%20support\">beta@fibe.gg</a> — найшвидший шлях для питань про акаунт чи доступ.</li><li><strong>Створи issue</strong> на <a href=\"https://github.com/fibegg\" target=\"_blank\" rel=\"noopener noreferrer\">github.com/fibegg</a> для багів і технічних проблем.</li><li><strong>Переглянь документацію</strong> на <a href=\"https://whats.fibe.gg/\" rel=\"noopener\">whats.fibe.gg</a> — там інструкції та можливості.</li></ul>"
+        },
+        {
+          "q": "Які ще ресурси про Fibe існують?",
+          "a": "<p>Fibe живе в невеликій родині сайтів, кожен з яких відповідає на одне запитання:</p><ul><li><a href=\"https://why.fibe.gg/\" rel=\"noopener\">why.fibe.gg</a> — чому творці обирають Fibe</li><li><a href=\"https://whats.fibe.gg/\" rel=\"noopener\">whats.fibe.gg</a> — що вміє Fibe, з документацією</li><li><a href=\"https://where.fibe.gg/\" rel=\"noopener\">where.fibe.gg</a> — де знайти Fibe</li><li><a href=\"https://when.fibe.gg/\" rel=\"noopener\">when.fibe.gg</a> — коли можна приєднатися</li><li><a href=\"https://blog.fibe.gg/\" rel=\"noopener\">blog.fibe.gg</a> — новини та докладні матеріали</li><li><a href=\"https://github.com/fibegg\" target=\"_blank\" rel=\"noopener noreferrer\">github.com/fibegg</a> — код та issues</li></ul>"
+        },
+        {
+          "q": "Чи мій код і дані приватні?",
+          "a": "<p>Так. Твої проєкти, код і дані належать тобі. Fibe ізолює роботу кожного творця в окремому середовищі, і ми не ділимося твоїми приватними проєктами. Якщо маєш конкретне запитання про безпеку чи обробку даних — напиши на <a href=\"mailto:beta@fibe.gg?subject=Privacy%20question\">beta@fibe.gg</a>, і ми відповімо особисто.</p>"
+        }
+      ],
+      "ask_prompt": "показати відповідь?",
+      "ask_yes": "Так",
+      "ask_no": "ні"
+    },
+    "contact": {
+      "title": "Залишилося запитання?",
+      "lede": "Не знайшов відповіді тут?",
+      "email_label": "Написати на support@fibe.gg",
+      "github_label": "Створити issue на GitHub"
+    },
+    "footer": {
+      "family": {
+        "fibe_gg": "fibe.gg",
+        "why": "why",
+        "where": "where",
+        "when": "when",
+        "whats": "whats",
+        "faq": "faq",
+        "blog": "blog"
+      },
+      "support": "<strong>Підтримай Україну.</strong>\n            <span class=\"footer__support-sub\">росія — країна-терорист.</span>",
+      "copyright": "© <span id=\"year\">2026</span> fibe.gg — Усі права захищено."
+    }
+  }
+}
