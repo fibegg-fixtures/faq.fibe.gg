@@ -8,7 +8,7 @@
 
 ## What is Fibe ?
 
-Its a new way to build software which scales with experience:
+It's a new way to build software which scales with experience:
 
 1. Describe your idea in a chat
 
@@ -20,7 +20,7 @@ Its a new way to build software which scales with experience:
 
 ## What is Fibe under the hood ?
 
-Its a docker compose orchestrator with git and LLM agents as first class citizens:
+It's a docker compose orchestrator with git and LLM agents as first-class citizens:
 
 1. Define your application as a `docker-compose.yml` file
 
@@ -32,11 +32,42 @@ Its a docker compose orchestrator with git and LLM agents as first class citizen
 
 5. Bring your own LLM
 
-## Who is Fibe for?
+## Who is Fibe for ?
 
 Practically anyone. See [why.fibe.gg](https://why.fibe.gg/) for more details
 
-## How do I get started?
+## How Fibe compares to X ?
+
+Fibe has no public competitors as of today.
+There are many products that may look similar, achieving the same results.
+
+Surely, there are many ways software could be developed.
+One of them is to use [esoteric programming languages](https://en.wikipedia.org/wiki/Brainfuck) hosted on a home router.
+
+But none of them offer the following (especially, together):
+
+- Bring your own servers and LLM
+- Pay per server, flat. Even if it's an [AMD EPYC 9965](https://en.wikipedia.org/wiki/Epyc) (192c/384t) and hundreds of your team members use it
+- Use regular docker-compose.yml to deploy real environments - no Kubernetes, no CloudFormation, no gitops
+- Let non-developers make an impact - less user stories and bug reports, more product changes
+- Securely control your environments from mobile - test, debug, develop
+
+## Limitations and tradeoffs
+
+Fibe is the best tool for software development. It's not aimed for operations.
+
+Fibe manages docker compose and docker compose only works on a single server.
+It makes a lot of things much simpler and straightforward.
+But it becomes non-trivial to scale your application horizontally.
+
+We have plans to add seamless horizontal scaling to Fibe in the future, but this is not a priority.
+
+First, Fibe is designed for **development**, and for **operations** we recommend deploying to cloud providers like [Scaleway](https://www.scaleway.com/en/) or [Hetzner](https://www.hetzner.com/).
+
+Second, you could be surprised [how far](https://nickcraver.com/blog/2016/02/17/stack-overflow-the-architecture-2016-edition/) a modern server may take you.
+
+
+## How do I get started ?
 
 Fibe is currently in closed beta.
 
@@ -44,7 +75,7 @@ Fibe is currently in closed beta.
 - **Request early access** by emailing [beta@fibe.gg](mailto:beta@fibe.gg?subject=Beta%20access%20request).
 
 
-## How do I get technical support?
+## How do I get technical support ?
 
 Fibe may be complicated at times.
 
@@ -57,9 +88,9 @@ Fibe may be complicated at times.
 
 ### Enterprise support
 
-Send message at [enterprise@fibe.gg](mailto:support@fibe.gg?subject=Fibe%20support) — we support different tiers from 2 hours per month to forward deployeed engineers
+Send a message at [enterprise@fibe.gg](mailto:support@fibe.gg?subject=Fibe%20support) — we support different tiers from 2 hours per month to forward-deployed engineers
 
-## What other resources about Fibe exist?
+## What other resources about Fibe exist ?
 
 - [why.fibe.gg](https://why.fibe.gg/)
 - [whats.fibe.gg](https://whats.fibe.gg/)
