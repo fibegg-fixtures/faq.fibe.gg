@@ -106,6 +106,10 @@
         "faq": "faq",
         "blog": "blog"
       },
+      "legal": {
+        "terms": "Terms of Service",
+        "privacy": "Privacy Policy"
+      },
       "support": "<strong>Support Ukraine.</strong>\n            <span class=\"footer__support-sub\">russia is a terrorist state.</span>",
       "copyright": "© <span id=\"year\">2026</span> fibe.gg — All rights reserved."
     }
@@ -216,6 +220,10 @@
         "whats": "whats",
         "faq": "faq",
         "blog": "blog"
+      },
+      "legal": {
+        "terms": "Умови надання послуг",
+        "privacy": "Політика конфіденційності"
       },
       "support": "<strong>Підтримай Україну.</strong>\n            <span class=\"footer__support-sub\">росія — країна-терорист.</span>",
       "copyright": "© <span id=\"year\">2026</span> fibe.gg — Усі права захищено."
