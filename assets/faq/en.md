@@ -36,6 +36,13 @@ It's a docker compose orchestrator with git and LLM agents as first-class citize
 
 Practically anyone. See [why.fibe.gg](https://why.fibe.gg/) for more details
 
+We are in the process of development of dedicated pages for different roles:
+
+- Founders / CTO / VPoE, Engineering Managers — [ai-native.fibe.gg](https://ai-native.fibe.gg)
+- LLM researchers — TBD
+- Domain Experts — TBD
+- Plugins / Extensions developers — TBD
+
 ## How Fibe compares to X ?
 
 Fibe has no public competitors as of today.
